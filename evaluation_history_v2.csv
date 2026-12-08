@@ -1,0 +1,5 @@
+Date,Question,Answer Model,Judge Model,Reference Answer,AI Answer,Score,Verdict,Hallucination,Evaluation
+2026-10-25 12:36:13,which is the largest planet in our solar system,llama3.2:1b,llama3.2:1b,The largest planet in our solar system is Jupiter.,"The largest planet in our solar system is Jupiter. It is a gas giant, meaning it is primarily composed of hydrogen and helium gases. Jupiter is the fifth planet from the Sun and is the largest of all the planets in terms of both mass and size. It has a diameter of approximately 142,984 kilometers (88,846 miles), which is more than 11 times the diameter of the Earth.",9,Correct,Low,"Score: 9/10
+Verdict: Correct
+Hallucination: Low
+Reason: The AI generated answer is correct in stating that Jupiter is the largest planet in our solar system, but it lacks the specific details about its composition, size, and diameter, which are crucial for a more accurate answer."
